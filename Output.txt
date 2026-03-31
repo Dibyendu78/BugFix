@@ -1,0 +1,22 @@
+=== Section 1: OOP ===
+Premium product created: Product(Laptop, ₹45000)
+Discounted price: 40500.0
+
+=== Section 2: Cart ===
+Cart1: ['Laptop']
+Cart2: ['Phone']
+
+=== Section 3: Recursion ===
+Expected: 810.0 | Got: 810.0
+
+=== Section 4: Data Processing ===
+Top products: [{'name': 'D', 'price': 2000}, {'name': 'B', 'price': 1500}]
+
+=== Section 5: String Utils ===
+Label: LAPTOP | INR 45000.00
+
+=== Section 7: Sets ===
+Common customers: {102, 103}
+
+=== Section 8: Lambda ===
+Discounted: [500, 800, 1020.0, 1700.0]
